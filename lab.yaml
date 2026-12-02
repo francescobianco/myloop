@@ -1,0 +1,13 @@
+# Loop "lab" — dichiarazione pubblica.
+# Qui si dichiara che cosa esiste. Nessun segreto: chiavi, password e accessi
+# restano sulle macchine e determinano solo che cosa è presente.
+
+loop: lab
+description: Il mio laboratorio
+owner: francescobianco
+
+resources:
+  yoga7:
+    kind: computer
+    description: Notebook Lenovo Yoga 7
+    os: linux
