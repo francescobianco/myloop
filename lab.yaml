@@ -17,3 +17,17 @@ resources:
     description: VPS IONOS, proxy US
     provider: ionos
     os: linux
+
+  intel5:
+    kind: computer
+    description: PC dell'ufficio
+    os: linux
+
+  fh-mos:
+    kind: device
+    description: Braccialetto Fit-Here (PhyPlus PHY62xx) con MorseOS
+    # Nodo mobile: non ha un indirizzo fisso, è raggiungibile dai nodi che gli sono vicini.
+    mobile: true
+    link: ble
+    ble_name: FH-MOS
+    via: [yoga7, intel5]
