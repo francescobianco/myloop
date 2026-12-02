@@ -11,3 +11,9 @@ resources:
     kind: computer
     description: Notebook Lenovo Yoga 7
     os: linux
+
+  proxy:
+    kind: computer
+    description: VPS IONOS, proxy US
+    provider: ionos
+    os: linux
